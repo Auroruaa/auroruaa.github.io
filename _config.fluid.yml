@@ -3,11 +3,36 @@ theme_static_prefix: lib/fluid/
 
 # 导航栏标题
 navbar:
-  blog_title: "Aurora's Blog" # 改成你喜欢的名字
+  blog_title: "「华枝春满，天心月圆」" # 这是你之前改好的
 
-# 开启数学公式 (针对你的高数/竞赛学习)
+# 开启首页打字机效果
+index:
+  slogan:
+    enable: true
+    text: "陌上花开"
+    typing: true
+  auto_excerpt: true
+  read_more_text: "查看全文"
+
+# 所有关于文章页的配置（全部放在这一个 post 下面）
 post:
+  # 1. 数学公式配置
   math:
     enable: true
     specific: true
     engine: mathjax
+  # 2. 目录配置
+  toc:
+    enable: true
+    heading_selector: h1,h2,h3,h4,h5,h6
+  # 3. 版权声明
+  copyright:
+    enable: true
+    content: "本博客所有文章除特别声明外，均采用 CC BY-SA 4.0 许可协议。转载请注明出处！"
+
+
+about:
+    slogan:
+    enable: true
+    text: "祈尔繁芜胜常春" 
+    typing: true 

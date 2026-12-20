@@ -9,11 +9,11 @@ description: ''
 keywords:
 author: Auroruaa
 language: zh-CN
-timezone: ''
+timezone: 'Asia/Shanghai'
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
-url: http://example.com
+url: https://auroruaa.github.io
 permalink: :year/:month/:day/:title/
 permalink_defaults:
 pretty_urls:
@@ -101,4 +101,23 @@ theme: fluid
 # Deployment
 ## Docs: https://hexo.io/docs/one-command-deployment
 deploy:
-  type: ''
+  type: git
+  repo: git@github.com:Auroruaa/auroruaa.github.io.git
+  branch: main
+  force: true
+
+live2d:
+  enable: true
+  # 只有在电脑端才显示（手机屏幕太小，挡视线）
+  mobile:
+    show: false 
+  # 模型选择
+  model:
+    use: live2d-widget-model-hijiki  # 如果你领养的是黑猫，把这里改成 live2d-widget-model-hijiki
+  # 显示位置和大小
+  display:
+    position: right  # 放在屏幕右下角 (也可以改成 left)
+    width: 150       # 宽度像素
+    height: 300      # 高度像素
+    hOffset: 0       # 水平偏移量
+    vOffset: -20     # 垂直偏移量（负数表示往下移）
